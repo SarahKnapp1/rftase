@@ -3,8 +3,8 @@
 Prediction of multiple-turnover (MTO) farnesyltransferase substrates from
 AlphaFold3 embeddings of FTase-peptide complexes.
 
-Companion code for *Structure-based identification of farnesyltransferase
-substrates using AlphaFold3*.
+Companion code for *Structure-based discovery and validation of
+farnesyltransferase substrates using AlphaFold3*.
 
 ## Usage
 
