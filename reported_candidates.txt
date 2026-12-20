@@ -1,0 +1,35 @@
+# Sequences reported as predicted candidates (Table 1A and 1B).
+# Table 1A, top-scoring peptides
+civm
+cvlm
+cmvm
+cgvm
+cilm
+cyvs
+cnia
+cqiq
+cglm
+ccim
+cliq
+cmim
+ciiv
+chlq
+cnvm
+# Table 1B, motifs at C-termini of human proteins
+cvvs
+cmlm
+cvvh
+cnfm
+chth
+cllh
+clgm
+cvlv
+cfvi
+cfif
+cysh
+csva
+clws
+cfvf
+clqq
+cavm
+cymg
