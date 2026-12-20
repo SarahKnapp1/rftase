@@ -2,10 +2,10 @@
 RFTASE: random forest on AF3 embeddings, classifying CXXX' sequences as
 multiple-turnover (MTO) or non-MTO (STO + NON).
 
-Runs the cross-validation, then scores the test set, the ND set and the human
-scan with the model left by the final fold, which is the model reported in the
-paper. Repeats everything with a model refitted on all 329 training peptides
-and compares the two.
+Runs the cross-validation, then scores the test set and the remaining CXXX'
+sequences with the model left by the final fold, which is the model reported
+in the paper. The scan is then repeated with a model refitted on all 329
+training peptides, and the two sets of scores are compared.
 """
 import numpy as np
 import pandas as pd
