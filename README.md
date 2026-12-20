@@ -55,10 +55,9 @@ and evaluation, and the script says how many.
 
 The scores reported in the paper come from the classifier and scaler left by
 the final cross-validation fold, trained on 297 of the 329 training peptides.
-That model was never exposed to the test set, to the unannotated peptides or
-to the scanned human sequences. The script rebuilds it explicitly rather than
-relying on the state the loop happens to leave behind, and reports it
-alongside a model refitted on all the training data.
+That model was never exposed to the test set or to the unannotated CXXX'
+sequences, which include all newly reported candidates. The script reports
+this model alongside a model refitted on all the training data.
 
 The structural models were generated with AlphaFold3 through a local
 implementation (https://github.com/Kuhlman-Lab/alphafold3, commit c6d8e0a)
