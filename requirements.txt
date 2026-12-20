@@ -1,6 +1,5 @@
-# fill in the versions actually used:
-#   python -c "import sys,numpy,pandas,scipy,sklearn; print(sys.version.split()[0]); [print(m.__name__, m.__version__) for m in (numpy,pandas,scipy,sklearn)]"
-numpy==
-pandas==
-scipy==
-scikit-learn==
+# Python 3.13
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+scikit-learn==1.6.1
