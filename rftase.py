@@ -31,7 +31,7 @@ HP = dict(
     max_depth=5,              # trees are limited to depth 5, to limit overfitting
     min_samples_leaf=10,      # every leaf must hold at least 10 training peptides
     random_state=42,          # fixed seed, so every run gives the same result
-    class_weight="balanced",  # upweights the smaller class (more MTO than non-MTO)
+    class_weight="balanced",  
 )
 
 
@@ -39,7 +39,7 @@ def load(path, labelled=True):
     """Read one CSV and return the table, the feature matrix and the labels."""
     df = pd.read_csv(path)
     if labelled:
-        # Guard against rows that carry no usable class, e.g. ND.
+        # Safety check only; nothing is dropped from the files in this repository
         known = df["Exp_Result"].isin(["MTO", "STO", "NON"])
         if not known.all():
             print(f"{path}: dropped {(~known).sum()} rows without a class")
@@ -77,7 +77,7 @@ for train_idx, val_idx in skf.split(X, y):
     pred_all += list(np.where(p >= 0.5, "MTO", "NON-STO"))  # 0.5 is the decision boundary
     prob_all += list(p)
 
-true_all, pred_all, prob_all = map(np.array, (true_all, pred_all, prob_all))
+true_all, pred_all, prob_all = map(np.array, (true_all, pred_all, prob_all)) ##### i am here 
 print("cross-validation")
 # Plain accuracy: the fraction of peptides called correctly.
 print(f"  accuracy          {accuracy_score(true_all, pred_all):.3f}")
