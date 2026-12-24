@@ -89,8 +89,8 @@ print(classification_report(true_all, pred_all, digits=3))
 
 # ---- the two models ----
 # The scores in the paper come from the model left by the final fold. The loop
-# above leaves m and sc holding it, but relying on that is fragile, so the final
-# fold is rebuilt here explicitly. The seed is fixed, so the split is identical.
+# above leaves m and sc holding it, the final fold is rebuilt here explicitly. 
+# The seed is fixed, so the split is identical.
 for train_idx, _ in skf.split(X, y):
     sc_fold = StandardScaler()
     m_fold = RandomForestClassifier(**HP).fit(sc_fold.fit_transform(X[train_idx]), y[train_idx])
