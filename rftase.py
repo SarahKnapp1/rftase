@@ -77,7 +77,7 @@ for train_idx, val_idx in skf.split(X, y):
     pred_all += list(np.where(p >= 0.5, "MTO", "NON-STO"))  # 0.5 is the decision boundary
     prob_all += list(p)
 
-true_all, pred_all, prob_all = map(np.array, (true_all, pred_all, prob_all)) ##### i am here 
+true_all, pred_all, prob_all = map(np.array, (true_all, pred_all, prob_all)) 
 print("cross-validation")
 # Plain accuracy: the fraction of peptides called correctly.
 print(f"  accuracy          {accuracy_score(true_all, pred_all):.3f}")
