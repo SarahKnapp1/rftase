@@ -33,7 +33,7 @@ both models.
 |---|---|
 | `train_validation_mean_embeddings_labeled.csv` | 329 training peptides: the mean-pooled AF3 embedding of each complex and its experimental class |
 | `test_mean_embeddings_labeled.csv` | the 29 peptides of the independent test set, same format |
-| `ND_mean_embeddings.csv` | the 7,642 scanned sequences with no experimental classification |
+| `ND_mean_embeddings.csv.zip` | the 7,642 scanned sequences with no experimental classification |
 | `af3_structural_scores.tsv` | peptide backbone RMSD, peptide pLDDT, iPAE and the conserved hydrogen bond distances, for every model of every CXXX' sequence |
 | `reported_candidates.txt` | the 32 sequences reported as predicted candidates (Table 1A and 1B) |
 | `scan_scored.csv` | written by `rftase.py`: the predicted MTO probability of every scanned sequence under both models |
