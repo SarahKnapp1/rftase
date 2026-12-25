@@ -6,8 +6,6 @@ permuted, so that no real relationship between the embeddings and the labels
 remains. If the pipeline is sound, performance on permuted labels should fall
 to chance. This checks that the reported performance does not follow from the
 size of the feature set alone (384 features for 329 peptides).
-
-Takes about ten minutes. Not needed to reproduce the figures.
 """
 import numpy as np
 import pandas as pd
@@ -18,9 +16,8 @@ from sklearn.metrics import balanced_accuracy_score, roc_auc_score
 
 TRAIN = "data/train_validation_mean_embeddings_labeled.csv"
 
-# With 100 permutations the smallest reachable P is 1/101, reported as < 0.01.
 N_PERMUTATIONS = 100
-SEED = 0                  # seed for the permutations, so the run repeats exactly
+SEED = 1                  # seed for the permutations, so the run repeats exactly
 
 # The same hyperparameters as in rftase.py. Nothing about the model changes
 # here; only the labels do.
